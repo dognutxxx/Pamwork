@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  
+  /* Clean Luxury Palette */
+  --color-primary: #D4AF37; /* Elegant Metallic Gold */
+  --color-background-light: #FDFCF8; /* Warm Clean White */
+  --color-background-dark: #1C1917; /* Warm Black (kept for reference but unused in clean theme) */
+  --color-surface-cream: #F2F0E9; /* Soft Beige/Cream */
+  --color-charcoal: #292524; /* Soft Charcoal */
+  
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+  --animate-bounce-slow: bounceSlow 3s infinite;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceSlow {
+  0%, 100% {
+    transform: translateY(-5%);
+  }
+  50% {
+    transform: translateY(5%);
+  }
+}
